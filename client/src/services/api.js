@@ -1,6 +1,6 @@
-// MediVault API Client
+// DigiHealth API Client
 
-const API_BASE = '/api';
+const API_BASE = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api` : '/api';
 
 function getAuthHeaders() {
   const token = localStorage.getItem('medivault_token');

@@ -1,0 +1,102 @@
+@import './variables.css';
+
+/* Timeline Container */
+.timeline-stream-container {
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 0;
+}
+
+.timeline-stream-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 28px;
+  width: 2px;
+  background: var(--border-medium);
+}
+
+.timeline-event-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.timeline-event-icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-full);
+  background: var(--bg-surface);
+  border: 2px solid var(--border-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 2;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.timeline-event-card:hover .timeline-event-icon-circle {
+  border-color: var(--primary-600);
+  box-shadow: 0 0 0 4px var(--primary-100);
+  transform: scale(1.05);
+}
+
+.timeline-icon-visit { background: #e0f2fe; color: #0284c7; }
+.timeline-icon-rx { background: #ccfbf1; color: #0f766e; }
+.timeline-icon-report { background: #fae8ff; color: #9333ea; }
+.timeline-icon-vital { background: #fee2e2; color: #e11d48; }
+
+.timeline-event-body {
+  flex: 1;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.timeline-event-card:hover .timeline-event-body {
+  border-color: var(--primary-300);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-event-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.timeline-event-title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.timeline-event-date {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.timeline-event-subtitle {
+  font-size: 0.875rem;
+  color: var(--primary-700);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-event-desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
